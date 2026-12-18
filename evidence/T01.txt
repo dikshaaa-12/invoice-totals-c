@@ -1,0 +1,32 @@
+Command: ./invoice practice-data.csv
+----- output -----
+item_id    name         qty      price   line_total
+ITEM-0001  Sample B       6        105          630
+ITEM-0002  Sample C       6        122          732
+ITEM-0003  Sample A       1        105          105
+ITEM-0004  Sample B      11        147         1617
+ITEM-0005  Sample B       2        128          256
+ITEM-0006  Sample A       3         77          231
+ITEM-0007  Sample C       4        455         1820
+ITEM-0008  Sample B      12        497         5964
+ITEM-0009  Sample A       1        387          387
+ITEM-0010  Sample C       6        175         1050
+ITEM-0011  Sample B      10        351         3510
+ITEM-0012  Sample C       6        263         1578
+ITEM-0013  Sample C       6         76          456
+ITEM-0014  Sample A       9        220         1980
+ITEM-0015  Sample B       8        416         3328
+ITEM-0016  Sample A       1        265          265
+ITEM-0017  Sample C       4        266         1064
+ITEM-0018  Sample C       6        298         1788
+ITEM-0019  Sample A       9        431         3879
+ITEM-0020  Sample B      12        314         3768
+ITEM-0021  Sample A       1         74           74
+ITEM-0022  Sample C       2        104          208
+ITEM-0023  Sample A       4        117          468
+ITEM-0024  Sample C      12        296         3552
+
+Valid rows : 24
+Rejected   : 0
+GRAND TOTAL: 38710 cents ($387.10)
+----- exit code: 0 -----

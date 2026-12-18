@@ -1,0 +1,4 @@
+Command: ./invoice tests/empty.csv
+----- output -----
+ERROR: file is empty (no header)
+----- exit code: 1 -----

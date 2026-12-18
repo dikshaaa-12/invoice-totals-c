@@ -1,0 +1,4 @@
+item_id,name,quantity,unit_price,stock
+ITEM-1,Sample A,2,100,5
+ITEM-2,Sample B,-5,50,3
+ITEM-3,Sample C,abc,50,3

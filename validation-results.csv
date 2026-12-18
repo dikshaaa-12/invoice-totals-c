@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Exit code 0; GRAND TOTAL 38710 cents ($387.10)","exit code 0; Rejected   : 0;GRAND TOTAL: 38710 cents ($387.10);",PASS,evidence/T01.txt
+T02,Missing or empty input,"Exit code 1; error message: file is empty","exit code 1; ERROR: file is empty (no header);",PASS,evidence/T02.txt
+T03,Constraint violation,"Exit code 2; 2 rows rejected; GRAND TOTAL 200 cents from the one valid row","exit code 2; ERROR line 3: negative value not allowed: 'ITEM-2,Sample B,-5,50,3';ERROR line 4: expected 5 valid fields: 'ITEM-3,Sample C,abc,50,3';Rejected   : 2;GRAND TOTAL: 200 cents ($2.00);",PASS,evidence/T03.txt

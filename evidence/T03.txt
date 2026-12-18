@@ -1,0 +1,11 @@
+Command: ./invoice tests/bad.csv
+----- output -----
+ERROR line 3: negative value not allowed: 'ITEM-2,Sample B,-5,50,3'
+ERROR line 4: expected 5 valid fields: 'ITEM-3,Sample C,abc,50,3'
+item_id    name         qty      price   line_total
+ITEM-1     Sample A       2        100          200
+
+Valid rows : 1
+Rejected   : 2
+GRAND TOTAL: 200 cents ($2.00)
+----- exit code: 2 -----
